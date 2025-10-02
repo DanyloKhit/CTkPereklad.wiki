@@ -5,7 +5,7 @@ Possibly More Functions
 
 Easter Eggs
 
-`Currently indev: rc-3 (UI revamp part 2)`
+`Currently completed: rc-3 (UI revamp part 2)`
 
 `On planning stage: rc-4/release (Easter Eggs + module updates)`
 
